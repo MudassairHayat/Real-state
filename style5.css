@@ -1,0 +1,153 @@
+/* ================
+   Reset + Global
+================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh; /* Full viewport height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("villas/10 (1).jpg") no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed;
+  font-family: "Poppins", sans-serif;
+  overflow: hidden; /* Disable page scroll */
+}
+
+/* ================
+   Navbar
+================ */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #ff9900;
+}
+
+.btn-nav {
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: #ff9900;
+  color: #fff !important;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.btn-nav:hover {
+  background: #ff7b00;
+}
+
+/* ================
+   Contact Section
+================ */
+.contact {
+  width: 100%;
+  max-width: 600px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.1); /* Glass look */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  color: #fff;
+}
+
+.contact h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #fff;
+}
+
+/* Form Styling */
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact input,
+.contact textarea {
+  padding: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 8px;
+  font-size: 1rem;
+  background: white;
+  color: white;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.5);
+  outline: none;
+}
+
+.contact textarea {
+  min-height: 120px;
+  resize: none;
+  overflow-y: auto; /* Allow scrolling inside textarea */
+}
+
+/* Send Button */
+.contact button {
+  width: 180px;
+  margin: 0 auto;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #0cd22d; /* Neon green */
+  color: #111;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 0 5px #0cd22d, 0 0 10px #0cd22d inset;
+}
+
+.contact button:hover {
+  background: #0cd22d;
+  color: #fff;
+  box-shadow: 
+    0 0 5px #0cd22d,
+    0 0 15px #0cd22d,
+    0 0 30px #0cd22d,
+    0 0 60px #0cd22d;
+  transform: scale(1.05);
+}
